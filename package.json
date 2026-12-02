@@ -1,0 +1,21 @@
+{
+  "name": "@profullstack/cart",
+  "version": "0.1.0",
+  "description": "A shopping cart for any page: a persistent cart store, <cart-button> and <cart-drawer> web components styled by @profullstack/css, and a server helper that prices the cart from your catalog and opens a CoinPay hosted checkout.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Profullstack, Inc.",
+  "homepage": "https://github.com/profullstack/cart#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/profullstack/cart.git" },
+  "keywords": ["cart", "shopping-cart", "ecommerce", "web-component", "coinpay", "crypto", "checkout"],
+  "exports": {
+    ".": "./src/index.js",
+    "./server": "./src/server.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "peerDependencies": { "@profullstack/coinpay": ">=0.30.0" },
+  "peerDependenciesMeta": { "@profullstack/coinpay": { "optional": true } }
+}
